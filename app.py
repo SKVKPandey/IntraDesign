@@ -1,3 +1,4 @@
+import os
 from flask import Flask, request, render_template
 import openai
 import requests
@@ -5,7 +6,7 @@ from PIL import Image
 import io
 
 # Set up OpenAI API key
-openai.api_key = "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"
+openai.api_key = os.environ.get("OPENAI_API_KEY")
 
 app = Flask(__name__)
 
